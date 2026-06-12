@@ -1,0 +1,71 @@
+[
+  {
+    "id": "Introduction",
+    "title": "Introduction",
+    "thumbnail": "images/me.jpg",
+    "role": "Both friends and family members constitute a significant part of my life.",
+    "featured": true,
+    "detailImages": [
+      "images/family.jpg",
+      "images/friends.jpg"
+    ],
+    "description": "There are many things in the world that are man-made. Many of the wonderful things in my life were given to me by them."
+  },
+  {
+    "id": "A Unique Me",
+    "title": "A Unique Me",
+    "thumbnail": "images/me2.jpg",
+    "role": "이 부분은 자유를 사랑하고, 삶을 사랑하며, 탐험을 즐기는 나이다",
+    "featured": false,
+    "detailImages": ["images/travel1.jpg",
+    "images/travel2.jpg"
+  ],
+    "description": "모두가 사랑할 용기와 상처받을 용기를 갖기를 바란다.어릴 적, 아버지는 나를 데리고 여러 곳을 여행하셨다.책상 앞에서 고민하는 것보다 세상을 직접 보는 것이 더 낫다고 믿으셨다.그리고 그 이후, 나 역시 스스로 많은 곳을 찾아 나섰다."
+  },
+  {
+    "id": "Redefining Me이후 나는 대학생이 되어,한국에 와서 공부하게 되었다",
+    "title": "Redefining Me",
+    "thumbnail": "images/me3.jpg",
+    "role": "나는 나만의 삶을 시작했고,혼자 사는 생활을 시작했다.",
+    "featured": false,
+    "detailImages": ["images/food1.jpg",
+  "images/food2.jpg"],
+    "description": "엄마가 나를 돌봐주셨던 것처럼,이제는 스스로를 돌보고 있다."
+  },
+  {
+    "id": "Favorite brands",
+    "title": "Favorite brands",
+    "thumbnail": "images/brand1.jpg",
+    "role": "These are all the brands I like.",
+    "featured": false,
+    "detailImages": ["images/Brand2.jpg","images/brand3.jpg"],
+    "description": "The brands I like share a characteristic: not everyone is familiar with them, but they are minimalist."
+  },
+  {
+    "id": "Favorite Games",
+    "title": "Favorite Games",
+    "thumbnail": "images/GAME1.jpg",
+    "role": "These are the games I usually play.",
+    "featured": false,
+    "detailImages": ["images/GAME2.jpg","images/GAME3.jpg"],
+    "description": " Honor of Kings and League of Legends are both MOBA games."
+  },
+  {
+    "id": "Favorite Companies",
+    "title": "Favorite Companies",
+    "thumbnail": "images/Co.3.jpg",
+    "role": "These are the companies I really want to join.",
+    "featured": false,
+    "detailImages":["images/Co.2.jpg","images/Co.1.jpg"],
+    "description": "I enjoy anything related to media and film, and I want to work in the media field in the future."
+  },
+  {
+    "id": "CMAMPUS",
+    "title": "CAMPUS",
+    "thumbnail": "images/CAMPUS3.jpg",
+    "role": "This is my last few months of studying at school as a student.",
+    "featured": false,
+    "detailImages": ["images/CAMPUS1.jpg","images/CAMPUS2.jpg"],
+    "description": "School life is truly wonderful."
+  }
+]
